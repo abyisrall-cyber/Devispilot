@@ -1,0 +1,4 @@
+Polices Noto (Noto Sans, Noto Sans Arabic, Noto Sans Devanagari, Noto Sans SC)
+© The Noto Project Authors — SIL Open Font License 1.1 (https://openfontlicense.org).
+Utilisation, copie et redistribution libres, y compris dans un produit commercial.
+Sources : https://github.com/notofonts et https://github.com/notofonts/noto-cjk

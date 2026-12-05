@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --noir: #07060d;
+  --violet: #7c3aed;
+  --blanc: #ffffff;
+  --gris: #e5e7eb;
+}
+
+@theme inline {
+  --color-noir: var(--noir);
+  --color-violet: var(--violet);
+  --color-gris: var(--gris);
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--noir);
+  color: var(--blanc);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 3px;
+}
